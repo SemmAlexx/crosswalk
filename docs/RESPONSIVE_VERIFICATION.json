@@ -1,0 +1,98 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "view": "Workbench",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "view": "Connected records",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "view": "Journal",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "Workbench",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "Connected records",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "Journal",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "Workbench",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "Connected records",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "Journal",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "Workbench",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "Connected records",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "Journal",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  }
+]

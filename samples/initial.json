@@ -1,0 +1,11 @@
+[
+  {"kind":"customer","id":"cu_101","payload":{"name":"Maya Reed","email":"maya@example.test","company":"Northline Studio"}},
+  {"kind":"customer","id":"cu_102","payload":{"name":"Noah Ellis","email":"noah@example.test","company":"Cedar Workshop"}},
+  {"kind":"customer","id":"cu_103","payload":{"name":"Jules Park","email":"jules@example.test","company":"Paper & Pine"}},
+  {"kind":"customer","id":"cu_104","payload":{"name":"Ari Morgan","email":"ari@example.test","company":"Stillwater Goods"}},
+  {"kind":"customer","id":"cu_105","payload":{"name":"Robin Vale","email":"needs-review","company":"Sunday Supply"}},
+  {"kind":"order","id":"or_201","payload":{"customerId":"cu_101","reference":"NL-2041","amount":"1240.50","currency":"USD"}},
+  {"kind":"order","id":"or_202","payload":{"customerId":"cu_102","reference":"CW-1048","amount":"86.00","currency":"GBP"}},
+  {"kind":"order","id":"or_203","payload":{"customerId":"cu_103","reference":"PP-0330","amount":"415.25","currency":"EUR"}},
+  {"kind":"order","id":"or_204","payload":{"customerId":"cu_104","reference":"SG-0822","amount":"75.00","currency":"USD"}}
+]

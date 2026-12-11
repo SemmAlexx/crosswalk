@@ -1,0 +1,14 @@
+import {execFileSync} from 'node:child_process';
+import {cpSync,readFileSync,writeFileSync} from 'node:fs';
+import {dirname,resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const proof=JSON.parse(readFileSync(resolve(root,'showcase/verification.json'),'utf8'));
+const snapshot=JSON.parse(readFileSync(resolve(root,'showcase/snapshot.json'),'utf8'));
+if(proof.status!=='passed'||!proof.actualHttp||!snapshot.readOnly||!snapshot.curation.actualHttpEvidence)throw Error('Actual native HTTP evidence is required.');
+const output=resolve(root,'.artifacts/showcase-site');
+execFileSync('npm',['run','build','--','--base','./','--outDir',output,'--emptyOutDir'],{cwd:resolve(root,'frontend'),env:{...process.env,VITE_PUBLIC_SHOWCASE:'true'},stdio:'inherit'});
+cpSync(resolve(root,'showcase'),output,{recursive:true});
+for(const file of ['LICENSE','THIRD_PARTY_NOTICES.txt'])cpSync(resolve(root,file),resolve(output,file));
+writeFileSync(resolve(output,'.nojekyll'),'');
+console.log('Built actual read-only original reference integration evidence. No backend is hosted.');

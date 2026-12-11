@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "scope": "owned_original_synthetic_reference_services",
+  "actualHttp": true,
+  "separateSQLiteFiles": true,
+  "runtime": {
+    "python": "3.13.7",
+    "sqlite": "3.53.4"
+  },
+  "implementationHash": "3e2ea6f7007a4f5955187ae11feeab9c6aa428aa224af61f829e54bdbd044a3c",
+  "checks": [
+    "actual_operator_matches_current_implementation_bytes",
+    "independent_reference_instances_and_sqlite_files",
+    "initial_capture_has_no_destination_side_effects",
+    "invalid_source_is_visible_and_not_delivered",
+    "backfill_delivers_customers_before_orders",
+    "minor_unit_amount_is_exact",
+    "repeat_capture_and_delivery_make_no_duplicates",
+    "only_one_new_source_version_is_captured",
+    "corrected_version_can_deliver",
+    "independent_crm_edit_blocks_automatic_replacement",
+    "stale_destination_comparison_is_rejected",
+    "review_is_versioned_and_does_not_write_itself",
+    "reviewed_conditional_replacement_delivers",
+    "actual_503_refusal_is_retryable_without_commit",
+    "healthy_manual_retry_delivers_once",
+    "actual_commit_without_ack_is_uncertain",
+    "uncertain_request_is_not_blindly_replayed",
+    "receipt_readback_recovers_without_a_second_write",
+    "real_child_reaches_after_write_before_local_receipt_barrier",
+    "crm_committed_before_operator_process_kill",
+    "sigkill_restart_retains_uncertain_request",
+    "startup_does_not_automatically_replay",
+    "restart_receipt_reconciliation_does_not_repeat_write",
+    "old_committed_receipt_survives_all_process_restarts",
+    "actual_final_workspace_retains_pending_and_invalid_items",
+    "local_session_without_csrf_is_rejected",
+    "foreign_origin_is_rejected",
+    "actual_export_reconciles_all_observed_source_events"
+  ],
+  "crashCases": [
+    {
+      "sequence": 14,
+      "actualSigkill": true,
+      "crmCommittedBeforeKill": true,
+      "afterRestart": "uncertain",
+      "automaticReplay": false,
+      "writeAttemptsAfterReconciliation": 1
+    }
+  ],
+  "nativeCheckCount": 28,
+  "capturedEvents": 16,
+  "sourceRecords": 13,
+  "crmRecords": 11,
+  "exports": {
+    "json": {
+      "bytes": 29629,
+      "sha256": "a11aa8eec4ab1ce88f07f88071fd5bdc52801186214b870b95c4380ea48546ff"
+    },
+    "csv": {
+      "bytes": 1514,
+      "sha256": "7c3e7e0ddbe425127932712c442d2119d065382cf0985b50f8da2bf65c7a7985"
+    }
+  },
+  "boundary": "Original local reference APIs; no external CRM, client account, production deployment, live payment or third-party API equivalence is claimed."
+}

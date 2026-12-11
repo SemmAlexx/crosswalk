@@ -1,0 +1,17 @@
+sequence,kind,external_id,source_version,state,attempts,destination_etag
+16,customer,cu_108,1,pending,0,
+15,customer,cu_107,1,invalid,0,
+14,order,or_201,2,delivered,1,"""56d666920530164f7b511be13a75df9b39f4f365ef341a943b35341077977ee9"""
+13,customer,cu_106,1,delivered,1,"""b26c38bf0f88356c0c9962cd7a25debea0d98f93ecbf3c7a7216a9a741d2050e"""
+12,order,or_205,1,delivered,2,"""5898ccc556fcc3336ab0b1d610ccea2134c19cb5fecef7185da0e48ad6df1490"""
+11,customer,cu_101,2,delivered,1,"""5d42bb282d4131c86e22553dfd6dff16f159e5092d62296ed3a379f03c8ac6b9"""
+10,customer,cu_105,2,delivered,1,"""8fe4e509e149f8aa457f49f3d678ce8acbce215f7d71d3c3b9628687d525be3d"""
+9,order,or_204,1,delivered,1,"""72f87e159ecfef5acbbe91a4195909c2fa99623334e077afdf6264aab122ea41"""
+8,order,or_203,1,delivered,1,"""c9ed4ea534bb388e7ec097e25ec0aea304a2f1f73740c7f12c78542793ee386a"""
+7,order,or_202,1,delivered,1,"""eb91911622327d77e4355a1afb0b7eb3826c035a3921866c19715f4fb489a680"""
+6,order,or_201,1,delivered,1,"""4bf292a69c063fdfcd05048023b769ca9549ec271bfd6bb3dc64ba3c79a7a719"""
+5,customer,cu_105,1,superseded,0,
+4,customer,cu_104,1,delivered,1,"""db206bb4825b31e75528155356628ac52116fbfd01615fe87571461f4089657a"""
+3,customer,cu_103,1,delivered,1,"""69b01f3095fcce3413cc1e7fd4e88e45609b99498950d36a53232199c36d42f9"""
+2,customer,cu_102,1,delivered,1,"""17613160e441bcd8a23a3b986a422d023ba448e610f0e29ac44d292ea009b5e0"""
+1,customer,cu_101,1,delivered,1,"""4ba076edbb5b297021e602c64cc5914b30a9bd3370b85337db569b3caa37ff35"""

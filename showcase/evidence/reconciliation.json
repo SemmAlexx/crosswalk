@@ -1,0 +1,988 @@
+{
+  "contract": "crosswalk-reference-v1",
+  "cursor": 16,
+  "observedHighwater": 16,
+  "exportedAt": "2026-12-11T23:11:57.538117+00:00",
+  "totalOperations": 16,
+  "windowLimit": 1000,
+  "operations": [
+    {
+      "seq": 16,
+      "kind": "customer",
+      "recordId": "cu_108",
+      "sourceVersion": 1,
+      "source": {
+        "company": "West Archive",
+        "email": "sam@example.test",
+        "name": "Sam Porter"
+      },
+      "payload": {
+        "company": "West Archive",
+        "displayName": "Sam Porter",
+        "email": "sam@example.test"
+      },
+      "state": "pending",
+      "reason": "Ready for one-way delivery.",
+      "attempts": 0,
+      "revision": 1,
+      "baseEtag": null,
+      "requestBody": null,
+      "receipt": null,
+      "updated": "2026-12-11T23:11:57.469810+00:00",
+      "planHash": "328de1bb9db12da5d7e561d9a99769ff02fd1d7cd024d572e6c658d3925261a6"
+    },
+    {
+      "seq": 15,
+      "kind": "customer",
+      "recordId": "cu_107",
+      "sourceVersion": 1,
+      "source": {
+        "company": "West Archive",
+        "email": "review-required",
+        "name": "Lee Moss"
+      },
+      "payload": null,
+      "state": "invalid",
+      "reason": "Email must have an ASCII address shape; ownership is not checked.",
+      "attempts": 0,
+      "revision": 1,
+      "baseEtag": null,
+      "requestBody": null,
+      "receipt": null,
+      "updated": "2026-12-11T23:11:57.447093+00:00",
+      "planHash": "56b2be39d3883d6dfab4e1de420544255b375a5798c486bf9055a8798b827345"
+    },
+    {
+      "seq": 14,
+      "kind": "order",
+      "recordId": "or_201",
+      "sourceVersion": 2,
+      "source": {
+        "amount": "1300.25",
+        "currency": "USD",
+        "customerId": "cu_101",
+        "reference": "NL-2041"
+      },
+      "payload": {
+        "amountMinor": 130025,
+        "currency": "USD",
+        "customerExternalId": "cu_101",
+        "reference": "NL-2041"
+      },
+      "state": "delivered",
+      "reason": "Recovered the exact CRM receipt without another write.",
+      "attempts": 1,
+      "revision": 4,
+      "baseEtag": "\"4bf292a69c063fdfcd05048023b769ca9549ec271bfd6bb3dc64ba3c79a7a719\"",
+      "requestBody": {
+        "operation": "cw_2915f2611c11d323d410771f16b250480c9ab3f5",
+        "payload": {
+          "amountMinor": 130025,
+          "currency": "USD",
+          "customerExternalId": "cu_101",
+          "reference": "NL-2041"
+        },
+        "sourceVersion": 2
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:57.130275+00:00",
+        "etag": "\"56d666920530164f7b511be13a75df9b39f4f365ef341a943b35341077977ee9\"",
+        "id": "or_201",
+        "kind": "order",
+        "operation": "cw_2915f2611c11d323d410771f16b250480c9ab3f5",
+        "payloadHash": "7ceb43d3e802dd363a822464dc0e865bd8ff64152134104b9307192ff8bd2b95",
+        "sourceVersion": 2
+      },
+      "updated": "2026-12-11T23:11:57.425851+00:00",
+      "planHash": "d55c05d806c53b95f0b5a4e9254edf96be41e312b104b01542bd676fb7031daf"
+    },
+    {
+      "seq": 13,
+      "kind": "customer",
+      "recordId": "cu_106",
+      "sourceVersion": 1,
+      "source": {
+        "company": "West Archive",
+        "email": "rory@example.test",
+        "name": "Rory West"
+      },
+      "payload": {
+        "company": "West Archive",
+        "displayName": "Rory West",
+        "email": "rory@example.test"
+      },
+      "state": "delivered",
+      "reason": "Recovered the exact CRM receipt without another write.",
+      "attempts": 1,
+      "revision": 4,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_d007429efe71ca9039f58bef0eaf20bd4f76fdd6",
+        "payload": {
+          "company": "West Archive",
+          "displayName": "Rory West",
+          "email": "rory@example.test"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.709059+00:00",
+        "etag": "\"b26c38bf0f88356c0c9962cd7a25debea0d98f93ecbf3c7a7216a9a741d2050e\"",
+        "id": "cu_106",
+        "kind": "customer",
+        "operation": "cw_d007429efe71ca9039f58bef0eaf20bd4f76fdd6",
+        "payloadHash": "3b3b80da1af5dc94395665027cf17decc01ac230d05fecfbeacad5bcaeb1d6ae",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.741899+00:00",
+      "planHash": "a1698f5352c9a1e90ca692d538157f69b8d20b012e6acdce38674b8046aafa32"
+    },
+    {
+      "seq": 12,
+      "kind": "order",
+      "recordId": "or_205",
+      "sourceVersion": 1,
+      "source": {
+        "amount": "1999.00",
+        "currency": "USD",
+        "customerId": "cu_101",
+        "reference": "NL-2042"
+      },
+      "payload": {
+        "amountMinor": 199900,
+        "currency": "USD",
+        "customerExternalId": "cu_101",
+        "reference": "NL-2042"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 2,
+      "revision": 5,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_349a5ed66ce68ce2e89d432c5ea9f326b68ed03c",
+        "payload": {
+          "amountMinor": 199900,
+          "currency": "USD",
+          "customerExternalId": "cu_101",
+          "reference": "NL-2042"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.674602+00:00",
+        "etag": "\"5898ccc556fcc3336ab0b1d610ccea2134c19cb5fecef7185da0e48ad6df1490\"",
+        "id": "or_205",
+        "kind": "order",
+        "operation": "cw_349a5ed66ce68ce2e89d432c5ea9f326b68ed03c",
+        "payloadHash": "3016bd7fa54bcf82c32c39a5f4a97cfb20665c3d5953bae4221873a54d37cc3d",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.675545+00:00",
+      "planHash": "b025887e778d1e282e5ae148ac04efcbe17da1b7e4f5eec1b642b4c2df762107"
+    },
+    {
+      "seq": 11,
+      "kind": "customer",
+      "recordId": "cu_101",
+      "sourceVersion": 2,
+      "source": {
+        "company": "West Archive",
+        "email": "maya@example.test",
+        "name": "Maya — approved source"
+      },
+      "payload": {
+        "company": "West Archive",
+        "displayName": "Maya — approved source",
+        "email": "maya@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 5,
+      "baseEtag": "\"b1c91fcdccb74985296a8552295c42436e341b4cc63aaa46816b636d44632d12\"",
+      "requestBody": {
+        "operation": "cw_3c7664576a2df5c4b26f8884a2c5fdbfbaa6169e",
+        "payload": {
+          "company": "West Archive",
+          "displayName": "Maya — approved source",
+          "email": "maya@example.test"
+        },
+        "sourceVersion": 2
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.629911+00:00",
+        "etag": "\"5d42bb282d4131c86e22553dfd6dff16f159e5092d62296ed3a379f03c8ac6b9\"",
+        "id": "cu_101",
+        "kind": "customer",
+        "operation": "cw_3c7664576a2df5c4b26f8884a2c5fdbfbaa6169e",
+        "payloadHash": "ba88338dee464a3f8519264890571477ab552849e75f00933b2b35ca9e38355b",
+        "sourceVersion": 2
+      },
+      "updated": "2026-12-11T23:11:56.630787+00:00",
+      "planHash": "76b47f356c52b5fc5f540632d9e41230c39589a2f1d334d95b1f6c0dd5f3b3d8"
+    },
+    {
+      "seq": 10,
+      "kind": "customer",
+      "recordId": "cu_105",
+      "sourceVersion": 2,
+      "source": {
+        "company": "West Archive",
+        "email": "robin@example.test",
+        "name": "Robin Vale"
+      },
+      "payload": {
+        "company": "West Archive",
+        "displayName": "Robin Vale",
+        "email": "robin@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_78207f463c555edb9c243b2361e31f8b705db344",
+        "payload": {
+          "company": "West Archive",
+          "displayName": "Robin Vale",
+          "email": "robin@example.test"
+        },
+        "sourceVersion": 2
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.551893+00:00",
+        "etag": "\"8fe4e509e149f8aa457f49f3d678ce8acbce215f7d71d3c3b9628687d525be3d\"",
+        "id": "cu_105",
+        "kind": "customer",
+        "operation": "cw_78207f463c555edb9c243b2361e31f8b705db344",
+        "payloadHash": "bf5b690e9db8d3b9898de49820585aa501b926c1c420d81963bfd10bf5bb194d",
+        "sourceVersion": 2
+      },
+      "updated": "2026-12-11T23:11:56.552761+00:00",
+      "planHash": "7a3bcb0a8bfd07f8b51b04f138dc9bdc8f0bae91a789506f3e9f2b478ec3b3e8"
+    },
+    {
+      "seq": 9,
+      "kind": "order",
+      "recordId": "or_204",
+      "sourceVersion": 1,
+      "source": {
+        "amount": "75.00",
+        "currency": "USD",
+        "customerId": "cu_104",
+        "reference": "SG-0822"
+      },
+      "payload": {
+        "amountMinor": 7500,
+        "currency": "USD",
+        "customerExternalId": "cu_104",
+        "reference": "SG-0822"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_66fb3fb9e360c0a33294807b939aee6c8fbdc126",
+        "payload": {
+          "amountMinor": 7500,
+          "currency": "USD",
+          "customerExternalId": "cu_104",
+          "reference": "SG-0822"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.505168+00:00",
+        "etag": "\"72f87e159ecfef5acbbe91a4195909c2fa99623334e077afdf6264aab122ea41\"",
+        "id": "or_204",
+        "kind": "order",
+        "operation": "cw_66fb3fb9e360c0a33294807b939aee6c8fbdc126",
+        "payloadHash": "e48dc246b30479e636fd6e3a626a48900303c144856fbc0ab5f48f55b0f09c30",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.506046+00:00",
+      "planHash": "537b6ef0284617b57290b99a32e3f59542a4b132cb4a7b29e9f9735a440e24f8"
+    },
+    {
+      "seq": 8,
+      "kind": "order",
+      "recordId": "or_203",
+      "sourceVersion": 1,
+      "source": {
+        "amount": "415.25",
+        "currency": "EUR",
+        "customerId": "cu_103",
+        "reference": "PP-0330"
+      },
+      "payload": {
+        "amountMinor": 41525,
+        "currency": "EUR",
+        "customerExternalId": "cu_103",
+        "reference": "PP-0330"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_9fa394012cb429e31a0c872cd10e1512b296c0e5",
+        "payload": {
+          "amountMinor": 41525,
+          "currency": "EUR",
+          "customerExternalId": "cu_103",
+          "reference": "PP-0330"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.498464+00:00",
+        "etag": "\"c9ed4ea534bb388e7ec097e25ec0aea304a2f1f73740c7f12c78542793ee386a\"",
+        "id": "or_203",
+        "kind": "order",
+        "operation": "cw_9fa394012cb429e31a0c872cd10e1512b296c0e5",
+        "payloadHash": "66990446c0d23ca901ca63bfc173c883b54f72b99f2c2885471dd1e1a0ea39eb",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.499436+00:00",
+      "planHash": "9d78222fea2c5d8b3d20b473e3455a96facde5856c9af8a61209491686279c95"
+    },
+    {
+      "seq": 7,
+      "kind": "order",
+      "recordId": "or_202",
+      "sourceVersion": 1,
+      "source": {
+        "amount": "86.00",
+        "currency": "GBP",
+        "customerId": "cu_102",
+        "reference": "CW-1048"
+      },
+      "payload": {
+        "amountMinor": 8600,
+        "currency": "GBP",
+        "customerExternalId": "cu_102",
+        "reference": "CW-1048"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_51954ae9df581155b0ac1c7f7710fcb8e6131e33",
+        "payload": {
+          "amountMinor": 8600,
+          "currency": "GBP",
+          "customerExternalId": "cu_102",
+          "reference": "CW-1048"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.491385+00:00",
+        "etag": "\"eb91911622327d77e4355a1afb0b7eb3826c035a3921866c19715f4fb489a680\"",
+        "id": "or_202",
+        "kind": "order",
+        "operation": "cw_51954ae9df581155b0ac1c7f7710fcb8e6131e33",
+        "payloadHash": "12abd823a143b1c68841b11355c8dc25ecd9a91dc693003da6f45db6a4de6e6d",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.492421+00:00",
+      "planHash": "f5acee95839074f1b6ecbc68809a65b2d0b1daeaf5f2bd56126894104dfc66eb"
+    },
+    {
+      "seq": 6,
+      "kind": "order",
+      "recordId": "or_201",
+      "sourceVersion": 1,
+      "source": {
+        "amount": "1240.50",
+        "currency": "USD",
+        "customerId": "cu_101",
+        "reference": "NL-2041"
+      },
+      "payload": {
+        "amountMinor": 124050,
+        "currency": "USD",
+        "customerExternalId": "cu_101",
+        "reference": "NL-2041"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_83c3e2618abd6ef324debfac61c93133ba833b48",
+        "payload": {
+          "amountMinor": 124050,
+          "currency": "USD",
+          "customerExternalId": "cu_101",
+          "reference": "NL-2041"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.484683+00:00",
+        "etag": "\"4bf292a69c063fdfcd05048023b769ca9549ec271bfd6bb3dc64ba3c79a7a719\"",
+        "id": "or_201",
+        "kind": "order",
+        "operation": "cw_83c3e2618abd6ef324debfac61c93133ba833b48",
+        "payloadHash": "2879169cf250fc77398d8da31e054f98253084145d53f498d4741c42a1b0718d",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.485623+00:00",
+      "planHash": "8ac215ae6cf24a82e181ba491c00968e0ddba9d83c44070203ddee164454a166"
+    },
+    {
+      "seq": 5,
+      "kind": "customer",
+      "recordId": "cu_105",
+      "sourceVersion": 1,
+      "source": {
+        "company": "Sunday Supply",
+        "email": "needs-review",
+        "name": "Robin Vale"
+      },
+      "payload": null,
+      "state": "superseded",
+      "reason": "A newer source version was captured.",
+      "attempts": 0,
+      "revision": 2,
+      "baseEtag": null,
+      "requestBody": null,
+      "receipt": null,
+      "updated": "2026-12-11T23:11:56.539877+00:00",
+      "planHash": "b40838cd55d3c5ad2257c6d1193eb8f240962ee8e5cfcce9c311de3a5f3d2739"
+    },
+    {
+      "seq": 4,
+      "kind": "customer",
+      "recordId": "cu_104",
+      "sourceVersion": 1,
+      "source": {
+        "company": "Stillwater Goods",
+        "email": "ari@example.test",
+        "name": "Ari Morgan"
+      },
+      "payload": {
+        "company": "Stillwater Goods",
+        "displayName": "Ari Morgan",
+        "email": "ari@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_81ff778fe29133140b503250af34009f3be2ae91",
+        "payload": {
+          "company": "Stillwater Goods",
+          "displayName": "Ari Morgan",
+          "email": "ari@example.test"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.477746+00:00",
+        "etag": "\"db206bb4825b31e75528155356628ac52116fbfd01615fe87571461f4089657a\"",
+        "id": "cu_104",
+        "kind": "customer",
+        "operation": "cw_81ff778fe29133140b503250af34009f3be2ae91",
+        "payloadHash": "c6a2892c9012d0391db573be7b8c21abfa62f1a24773d6ca521369078a3ea15f",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.478872+00:00",
+      "planHash": "1eb0841877cbba247905067ce9ac5df117a370ce62bd547f5298b64592084ff5"
+    },
+    {
+      "seq": 3,
+      "kind": "customer",
+      "recordId": "cu_103",
+      "sourceVersion": 1,
+      "source": {
+        "company": "Paper & Pine",
+        "email": "jules@example.test",
+        "name": "Jules Park"
+      },
+      "payload": {
+        "company": "Paper & Pine",
+        "displayName": "Jules Park",
+        "email": "jules@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_ced4c4cd3657e03eaedaec1a947fc436b3802781",
+        "payload": {
+          "company": "Paper & Pine",
+          "displayName": "Jules Park",
+          "email": "jules@example.test"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.472276+00:00",
+        "etag": "\"69b01f3095fcce3413cc1e7fd4e88e45609b99498950d36a53232199c36d42f9\"",
+        "id": "cu_103",
+        "kind": "customer",
+        "operation": "cw_ced4c4cd3657e03eaedaec1a947fc436b3802781",
+        "payloadHash": "83d16c2ba9e0423bdae11e13763d210f73a70dd03408754174d8534910db4f06",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.473235+00:00",
+      "planHash": "ce465a520f9ce6528392fdc991b4abe9a594a1a4e9e22e1d894a37d32086d182"
+    },
+    {
+      "seq": 2,
+      "kind": "customer",
+      "recordId": "cu_102",
+      "sourceVersion": 1,
+      "source": {
+        "company": "Cedar Workshop",
+        "email": "noah@example.test",
+        "name": "Noah Ellis"
+      },
+      "payload": {
+        "company": "Cedar Workshop",
+        "displayName": "Noah Ellis",
+        "email": "noah@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_d29300840d639e86bda7ef1be1dc176903f1f979",
+        "payload": {
+          "company": "Cedar Workshop",
+          "displayName": "Noah Ellis",
+          "email": "noah@example.test"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.466449+00:00",
+        "etag": "\"17613160e441bcd8a23a3b986a422d023ba448e610f0e29ac44d292ea009b5e0\"",
+        "id": "cu_102",
+        "kind": "customer",
+        "operation": "cw_d29300840d639e86bda7ef1be1dc176903f1f979",
+        "payloadHash": "0f053b48f88c8ee721ad99bb03baaf28dca95f6b98a821845607c7e329de4bd5",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.467498+00:00",
+      "planHash": "1dbd00d18da7f10d3804092a829e43f8d20e7445a683072c39a4ac73c0983521"
+    },
+    {
+      "seq": 1,
+      "kind": "customer",
+      "recordId": "cu_101",
+      "sourceVersion": 1,
+      "source": {
+        "company": "Northline Studio",
+        "email": "maya@example.test",
+        "name": "Maya Reed"
+      },
+      "payload": {
+        "company": "Northline Studio",
+        "displayName": "Maya Reed",
+        "email": "maya@example.test"
+      },
+      "state": "delivered",
+      "reason": "Exact durable CRM receipt verified.",
+      "attempts": 1,
+      "revision": 3,
+      "baseEtag": null,
+      "requestBody": {
+        "operation": "cw_d5a127b810519cbe72d883488fc651bf0e63c24e",
+        "payload": {
+          "company": "Northline Studio",
+          "displayName": "Maya Reed",
+          "email": "maya@example.test"
+        },
+        "sourceVersion": 1
+      },
+      "receipt": {
+        "committedAt": "2026-12-11T23:11:56.460375+00:00",
+        "etag": "\"4ba076edbb5b297021e602c64cc5914b30a9bd3370b85337db569b3caa37ff35\"",
+        "id": "cu_101",
+        "kind": "customer",
+        "operation": "cw_d5a127b810519cbe72d883488fc651bf0e63c24e",
+        "payloadHash": "2d2b97b2244a16c9f23636539dfba716e57aafc4dd2616afe9933a319f940a1d",
+        "sourceVersion": 1
+      },
+      "updated": "2026-12-11T23:11:56.461376+00:00",
+      "planHash": "d062b0210d7904794487f2dc83f194fed70585159b73417ef99bd088005b8e59"
+    }
+  ],
+  "journal": [
+    {
+      "id": 51,
+      "seq": 16,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:57.469819+00:00"
+    },
+    {
+      "id": 50,
+      "seq": 15,
+      "event": "captured",
+      "detail": "Email must have an ASCII address shape; ownership is not checked.",
+      "at": "2026-12-11T23:11:57.447104+00:00"
+    },
+    {
+      "id": 49,
+      "seq": 14,
+      "event": "delivered",
+      "detail": "Recovered the exact CRM receipt without another write.",
+      "at": "2026-12-11T23:11:57.425872+00:00"
+    },
+    {
+      "id": 48,
+      "seq": 14,
+      "event": "interrupted",
+      "detail": "No automatic replay on startup.",
+      "at": "2026-12-11T23:11:57.371880+00:00"
+    },
+    {
+      "id": 47,
+      "seq": 14,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:57.128765+00:00"
+    },
+    {
+      "id": 46,
+      "seq": 14,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.759163+00:00"
+    },
+    {
+      "id": 45,
+      "seq": 13,
+      "event": "delivered",
+      "detail": "Recovered the exact CRM receipt without another write.",
+      "at": "2026-12-11T23:11:56.741917+00:00"
+    },
+    {
+      "id": 44,
+      "seq": 13,
+      "event": "uncertain",
+      "detail": "The request may have committed. Reconcile its operation receipt; do not resend blindly.",
+      "at": "2026-12-11T23:11:56.710164+00:00"
+    },
+    {
+      "id": 43,
+      "seq": 13,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.707698+00:00"
+    },
+    {
+      "id": 42,
+      "seq": 0,
+      "event": "rehearsal_configured",
+      "detail": "Owned CRM test condition: lost_ack",
+      "at": "2026-12-11T23:11:56.698125+00:00"
+    },
+    {
+      "id": 41,
+      "seq": 13,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.693274+00:00"
+    },
+    {
+      "id": 40,
+      "seq": 12,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.675565+00:00"
+    },
+    {
+      "id": 39,
+      "seq": 12,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.673445+00:00"
+    },
+    {
+      "id": 38,
+      "seq": 0,
+      "event": "rehearsal_configured",
+      "detail": "Owned CRM test condition: none",
+      "at": "2026-12-11T23:11:56.665409+00:00"
+    },
+    {
+      "id": 37,
+      "seq": 12,
+      "event": "retry",
+      "detail": "CRM refused before its write. Retry is available.",
+      "at": "2026-12-11T23:11:56.658107+00:00"
+    },
+    {
+      "id": 36,
+      "seq": 12,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.656415+00:00"
+    },
+    {
+      "id": 35,
+      "seq": 0,
+      "event": "rehearsal_configured",
+      "detail": "Owned CRM test condition: unavailable",
+      "at": "2026-12-11T23:11:56.647084+00:00"
+    },
+    {
+      "id": 34,
+      "seq": 12,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.642990+00:00"
+    },
+    {
+      "id": 33,
+      "seq": 11,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.630802+00:00"
+    },
+    {
+      "id": 32,
+      "seq": 11,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.628832+00:00"
+    },
+    {
+      "id": 31,
+      "seq": 11,
+      "event": "reviewed_replacement",
+      "detail": "Verified synthetic source; explicit replacement approved.",
+      "at": "2026-12-11T23:11:56.612058+00:00"
+    },
+    {
+      "id": 30,
+      "seq": 11,
+      "event": "conflict",
+      "detail": "CRM has a pre-existing or independently edited value. Compare before replacement.",
+      "at": "2026-12-11T23:11:56.578743+00:00"
+    },
+    {
+      "id": 29,
+      "seq": 11,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.571005+00:00"
+    },
+    {
+      "id": 28,
+      "seq": 10,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.552777+00:00"
+    },
+    {
+      "id": 27,
+      "seq": 10,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.550629+00:00"
+    },
+    {
+      "id": 26,
+      "seq": 10,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.539918+00:00"
+    },
+    {
+      "id": 25,
+      "seq": 9,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.506060+00:00"
+    },
+    {
+      "id": 24,
+      "seq": 9,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.504063+00:00"
+    },
+    {
+      "id": 23,
+      "seq": 8,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.499450+00:00"
+    },
+    {
+      "id": 22,
+      "seq": 8,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.497275+00:00"
+    },
+    {
+      "id": 21,
+      "seq": 7,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.492442+00:00"
+    },
+    {
+      "id": 20,
+      "seq": 7,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.490202+00:00"
+    },
+    {
+      "id": 19,
+      "seq": 6,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.485638+00:00"
+    },
+    {
+      "id": 18,
+      "seq": 6,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.483455+00:00"
+    },
+    {
+      "id": 17,
+      "seq": 4,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.478887+00:00"
+    },
+    {
+      "id": 16,
+      "seq": 4,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.476479+00:00"
+    },
+    {
+      "id": 15,
+      "seq": 3,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.473248+00:00"
+    },
+    {
+      "id": 14,
+      "seq": 3,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.471137+00:00"
+    },
+    {
+      "id": 13,
+      "seq": 2,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.467516+00:00"
+    },
+    {
+      "id": 12,
+      "seq": 2,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.465046+00:00"
+    },
+    {
+      "id": 11,
+      "seq": 1,
+      "event": "delivered",
+      "detail": "Exact durable CRM receipt verified.",
+      "at": "2026-12-11T23:11:56.461393+00:00"
+    },
+    {
+      "id": 10,
+      "seq": 1,
+      "event": "write_started",
+      "detail": "Exact request was persisted before sending.",
+      "at": "2026-12-11T23:11:56.458725+00:00"
+    },
+    {
+      "id": 9,
+      "seq": 9,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445813+00:00"
+    },
+    {
+      "id": 8,
+      "seq": 8,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445803+00:00"
+    },
+    {
+      "id": 7,
+      "seq": 7,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445793+00:00"
+    },
+    {
+      "id": 6,
+      "seq": 6,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445783+00:00"
+    },
+    {
+      "id": 5,
+      "seq": 5,
+      "event": "captured",
+      "detail": "Email must have an ASCII address shape; ownership is not checked.",
+      "at": "2026-12-11T23:11:56.445772+00:00"
+    },
+    {
+      "id": 4,
+      "seq": 4,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445763+00:00"
+    },
+    {
+      "id": 3,
+      "seq": 3,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445752+00:00"
+    },
+    {
+      "id": 2,
+      "seq": 2,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445739+00:00"
+    },
+    {
+      "id": 1,
+      "seq": 1,
+      "event": "captured",
+      "detail": "Ready for one-way delivery.",
+      "at": "2026-12-11T23:11:56.445718+00:00"
+    }
+  ],
+  "scope": "Owned reference integration; newest 1,000 observed operations and 400 journal events. Raw business fields and review notes may be sensitive."
+}
